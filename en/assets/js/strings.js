@@ -183,7 +183,7 @@ export const S = {
 "tile.graph": "Graph of links",
 "tile.graph.text": "The whole family on one canvas: branches, hypotheses, who was alive in a chosen year.",
 "home.about": "Every fact leads to a source, and the source to the evidence where there is one. Facts with a citation: <strong>{a}</strong> of {b}.",
-"home.public": "Public version: the living and those close to the living are not here — no pages, no names in the tree, no scans.",
+"home.public": "Public version: people who are living, possibly living or recently deceased are not included — no pages, no names in the tree, no scans.",
 "home.private": "Private version: the living are shown with dates to the decade, without photos or notes. For publishing — <code>nysh site build --public</code>.",
 "home.private.custom": "Private version: the living are shown only as far as the <code>private:</code> section of <code>site.yml</code> allows. For publishing — <code>nysh site build --public</code>.",
 "home.built": "Built by Nyshporka {d}.",
